@@ -1,0 +1,145 @@
+home,score,away,group
+Comoros ,1–1, Gambia,A
+Tunisia ,1–0, Madagascar,A
+Gambia ,1–2, Tunisia,A
+Madagascar ,1–1, Comoros,A
+Madagascar ,1–1, Gambia,A
+Tunisia ,0–1, Comoros,A
+Gambia ,1–0, Madagascar,A
+Comoros ,1–1, Tunisia,A
+Madagascar ,2–3, Tunisia,A
+Gambia ,1–2, Comoros,A
+Tunisia ,0–1, Gambia,A
+Comoros ,1–0, Madagascar,A
+Central African Republic ,3–1, Lesotho,B
+Morocco ,4–1, Gabon,B
+Lesotho ,0–1, Morocco,B
+Gabon ,2–0, Central African Republic,B
+Gabon ,0–0, Lesotho,B
+Morocco ,5–0, Central African Republic,B
+Lesotho ,0–2, Gabon,B
+Central African Republic ,0–4, Morocco,B
+Lesotho ,1–0, Central African Republic,B
+Gabon ,1–5, Morocco,B
+Morocco ,7–0, Lesotho,B
+Central African Republic ,0–1, Gabon,B
+Egypt ,3–0, Cape Verde,C
+Mauritania ,1–0, Botswana,C
+Botswana ,0–4, Egypt,C
+Cape Verde ,2–0, Mauritania,C
+Cape Verde ,0–1, Botswana,C
+Egypt ,2–0, Mauritania,C
+Mauritania ,0–1, Egypt,C
+Botswana ,1–0, Cape Verde,C
+Botswana ,1–1, Mauritania,C
+Cape Verde ,1–1, Egypt,C
+Egypt ,1–1, Botswana,C
+Mauritania ,1–0, Cape Verde,C
+Libya ,1–1, Rwanda,D
+Nigeria ,3–0, Benin,D
+Rwanda ,0–0, Nigeria,D
+Benin ,2–1, Libya,D
+Benin ,3–0, Rwanda,D
+Nigeria ,1–0, Libya,D
+Rwanda ,2–1, Benin,D
+Libya ,0–3Awarded[note 1], Nigeria,D
+Rwanda ,0–1, Libya,D
+Benin ,1–1, Nigeria,D
+Nigeria ,1–2, Rwanda,D
+Libya ,0–0, Benin,D
+Algeria ,2–0, Equatorial Guinea,E
+Togo ,1–1, Liberia,E
+Equatorial Guinea ,2–2, Togo,E
+Liberia ,0–3, Algeria,E
+Algeria ,5–1, Togo,E
+Equatorial Guinea ,1–0, Liberia,E
+Liberia ,1–2, Equatorial Guinea,E
+Togo ,0–1, Algeria,E
+Liberia ,1–0, Togo,E
+Equatorial Guinea ,0–0, Algeria,E
+Algeria ,5–1, Liberia,E
+Togo ,3–0, Equatorial Guinea,E
+Sudan ,1–0, Niger,F
+Ghana ,0–1, Angola,F
+Niger ,1–1, Ghana,F
+Angola ,2–1, Sudan,F
+Ghana ,0–0, Sudan,F
+Angola ,2–0, Niger,F
+Sudan ,2–0, Ghana,F
+Niger ,0–1, Angola,F
+Niger ,4–0, Sudan,F
+Angola ,1–1, Ghana,F
+Ghana ,1–2, Niger,F
+Sudan ,0–0, Angola,F
+Sierra Leone ,0–0, Chad,G
+Ivory Coast ,2–0, Zambia,G
+Zambia ,3–2, Sierra Leone,G
+Chad ,0–2, Ivory Coast,G
+Zambia ,0–0, Chad,G
+Ivory Coast ,4–1, Sierra Leone,G
+Chad ,0–1, Zambia,G
+Sierra Leone ,1–0, Ivory Coast,G
+Chad ,1–1, Sierra Leone,G
+Zambia ,1–0, Ivory Coast,G
+Ivory Coast ,4–0, Chad,G
+Sierra Leone ,0–2, Zambia,G
+Tanzania ,0–0, Ethiopia,H
+DR Congo ,1–0, Guinea,H
+Ethiopia ,0–2, DR Congo,H
+Guinea ,1–2, Tanzania,H
+DR Congo ,1–0, Tanzania,H
+Guinea ,4–1, Ethiopia,H
+Tanzania ,0–2, DR Congo,H
+Ethiopia ,0–3, Guinea,H
+Ethiopia ,0–2, Tanzania,H
+Guinea ,1–0, DR Congo,H
+DR Congo ,1–2, Ethiopia,H
+Tanzania ,1–0, Guinea,H
+Guinea-Bissau ,1–0, Eswatini,I
+Mali ,1–1, Mozambique,I
+Eswatini ,0–1, Mali,I
+Mozambique ,2–1, Guinea-Bissau,I
+Mozambique ,1–1, Eswatini,I
+Mali ,1–0, Guinea-Bissau,I
+Eswatini ,0–3, Mozambique,I
+Guinea-Bissau ,0–0, Mali,I
+Eswatini ,1–1, Guinea-Bissau,I
+Mozambique ,0–1, Mali,I
+Mali ,6–0, Eswatini,I
+Guinea-Bissau ,1–2, Mozambique,I
+Kenya ,0–0, Zimbabwe,J
+Cameroon ,1–0, Namibia,J
+Zimbabwe ,0–0, Cameroon,J
+Namibia ,1–2, Kenya,J
+Namibia ,0–1, Zimbabwe,J
+Cameroon ,4–1, Kenya,J
+Kenya ,0–1, Cameroon,J
+Zimbabwe ,3–1, Namibia,J
+Namibia ,0–0, Cameroon,J
+Zimbabwe ,1–1, Kenya,J
+Cameroon ,2–1, Zimbabwe,J
+Kenya ,0–0, Namibia,J
+Congo ,1–0, South Sudan,K
+South Africa ,2–2, Uganda,K
+Uganda ,2–0, Congo,K
+South Sudan ,2–3, South Africa,K
+Uganda ,1–0, South Sudan,K
+South Africa ,5–0, Congo,K
+South Sudan ,1–2, Uganda,K
+Congo ,1–1, South Africa,K
+South Sudan ,3–2, Congo,K
+Uganda ,0–2, South Africa,K
+South Africa ,3–0, South Sudan,K
+Congo ,0–1, Uganda,K
+Malawi ,2–3, Burundi,L
+Senegal ,1–1, Burkina Faso,L
+Burundi ,0–1, Senegal,L
+Burkina Faso ,3–1, Malawi,L
+Burkina Faso ,4–1, Burundi,L
+Senegal ,4–0, Malawi,L
+Burundi ,0–2, Burkina Faso,L
+Malawi ,0–1, Senegal,L
+Burundi ,0–0, Malawi,L
+Burkina Faso ,0–1, Senegal,L
+Malawi ,3–0, Burkina Faso,L
+Senegal ,2–0, Burundi,L
